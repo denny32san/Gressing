@@ -1,0 +1,1 @@
+enemy_to_fight = global.enemy_fangaroo;
